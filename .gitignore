@@ -39,3 +39,6 @@ ENV/
 .venv/
 .DS_Store
 Thumbs.db
+
+# Security & cache hygiene
+security-artifacts/
